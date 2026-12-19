@@ -81,7 +81,7 @@
 
             #endregion
 
-            #region Task 3 - Sum of Two Integers (Triple if Equal)
+            #region Task 3 - Sum of Two Integers 
 
             //int num1, num2;
 
